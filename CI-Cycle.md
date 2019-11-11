@@ -6,6 +6,7 @@ The main goal of this project is executing the [mvn spring-boot:run](https://doc
 - spring-boot:run
 - Verify
 - Install
+- Deploy
 - Benchmark
 
 In adittion, there will be a post phase for all related to uploading artifacts.
@@ -26,6 +27,22 @@ In adittion, there will be a post phase for all related to uploading artifacts.
 
 
 # Spring-boot:run phase
+
+
+
+# Verify phase
+
+
+
+#Install phase
+
+
+
+# Benchmark phase
+
+
+
+# Deploy phase
 
 
 
