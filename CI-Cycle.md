@@ -28,7 +28,7 @@ spring.jpa.hibernate.ddl-auto=update
 
 # Validate phase
 
-In this phase, checkstyle tests will be executed.
+In this phase, checkstyle tests (checkstyle and sortpom) will be executed.
 
 - Input: workspace configured.
 - Output: 
@@ -43,7 +43,6 @@ In this phase, all the resources will be compiled.
 - Output: 
   - Correct compilation: it will continue with test phase.
   - Failed compilation: it will provoke a failure status and go directly to post phase. 
-
 
 # Test phase
 
@@ -69,7 +68,7 @@ In this phase, all compiled resources are packaged in a distributable format, su
 - Input: tested resources.
 - Output: 
   - Successful: packaged resources.
-  - Failed: 
+  - Failed: go directly to failure post.
 
 # Verify phase
 
@@ -77,27 +76,25 @@ In this phase, spotbug tests will be passed.
 
 - Input: workspace after package phase.
 - Output: 
-  - Bugs finded: 
-  - No bugs finded: 
-
-# Benchmark phase
-
-In this phase, benchmark tests will be executed. As this could be a really slow phase, is being executed with a timeout. 
-
-- Input: project already packaged, including benchmark modules.
-- Output: 
-  - Benchmarks have not caused a timeout: continue with the next phase.
-  - Benchmarks have caused a timeout: store artifacts and provoking a failure.
-
-# Install phase
-
-
+  - Bugs found: it will continue the lifecycle, storing all bugs in a file for archiving it later. 
+  - No bugs found: continue with next phase.
 
 # Deploy phase
 
 
 
+# Benchmark phase
+
+In this phase, benchmark tests will be executed. As this could be a really slow phase, is being executed with a timeout. 
+
+- Input: workspace already verified.
+- Output: 
+  - Benchmarks have not caused a timeout: continue with the next phase.
+  - Benchmarks have caused a timeout: store artifacts and provoking a failure.
+
 # Post phase
+
+In post phase, actions after the main lifecycle are executed. There are two differentiated phases:
 
 - Success: 
   - Upload report artifacts.
