@@ -89,6 +89,6 @@ As this phase is not considered interesting for the developement lifecycle, it o
 In post phase, actions after the main lifecycle are executed. There are two differentiated phases:
 
 - Success: 
-  - Upload report artifacts.
+  - Send reports via email.
   - Automatic merge. 
 - Failure: this state will execute another pipeline for storing the artifacts, for not worrying about what has to be uploaded. 
