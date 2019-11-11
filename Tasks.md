@@ -1,15 +1,15 @@
 # Project tasks
 ## Maven project
 
-- Configure project
-- Fix compilation problems
-- Solve dependency problems
-- Fix warnings
-- Update plugins
-- Pom refactor
+- Configure GitHub project. Estimated: 0.25 hours
+- Fix compilation problems. Estimated: 0.5 hoours
+- Solve dependency problems. Estimated: 0.5 hours
+- Fix warnings. Estimated: 0.75 hours
+- Update plugins. Estimated: 0.5 hours
+- Pom refactor. Estimated: 0.25 hours
 - Add maven plugins: 
-  - Checkstyle
-  - spotbugs
+  - checkstyle. Estimated: 0.5 hours
+  - spotbugs. Estimated: 
   - sortpom
 - Dockerize app
 
