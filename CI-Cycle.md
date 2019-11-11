@@ -60,9 +60,9 @@ In this phase, all tests will be executed.
 
 # Verify phase
 
-In this phase, spotbug tests will be passed. 
+In this phase, spotbug tests will be passed. As it is a heavy phase, it is only executed when a branch is going to merge.  
 
-- Input: workspace after package phase.
+- Input: workspace after test phase.
 - Output: 
   - Bugs found: it will continue the lifecycle, storing all bugs in a file for archiving it later. 
   - No bugs found: continue with next phase.
