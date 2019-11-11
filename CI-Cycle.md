@@ -1,6 +1,6 @@
 The main goal of this project is executing the [mvn spring-boot:run](https://docs.spring.io/spring-boot/docs/current/maven-plugin/run-mojo.html), which executes the Maven default lifecycle until test phase. So, we will have the following phases: 
 
-- Validade
+- Validate
 - Compile
 - Test
 - spring-boot:run
@@ -32,6 +32,7 @@ In this phase, all the resources will be compiled.
 
 # Test phase
 
+In this phase, all tests will be executed
 
 
 # Spring-boot:run phase
