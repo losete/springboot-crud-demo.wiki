@@ -26,6 +26,11 @@ spring.datasource.password=passtests
 spring.jpa.hibernate.ddl-auto=update
 ```
 
+Accomplishing this tasks, inputs and outputs will be:
+
+- Input: non-configured repository.
+- Output: configured workspace. 
+
 # Validate phase
 
 In this phase, checkstyle tests (checkstyle and sortpom) will be executed.
