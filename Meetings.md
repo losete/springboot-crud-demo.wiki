@@ -1,5 +1,8 @@
-# Monday 11th November
-## Tracking
+# Meetings
+
+In this page there is a list of the things treated on meetings
+
+## Monday 11th November
 - Configure project
 - Solve dependency problems
 - Fix warnings
