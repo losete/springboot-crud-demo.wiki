@@ -5,10 +5,7 @@ The main goal of this project is executing the [mvn spring-boot:run](https://doc
 - Compile
 - Test
 - spring-boot:run
-- Package
-- Verify
-- Install
-- Deploy
+- spotbugs
 - Benchmark
 
 In adittion, there will be a post phase for all related to uploading artifacts.
@@ -58,7 +55,7 @@ In this phase, all tests will be executed.
   - Correct test compilation: it will continue with spring-boot:run and package phases.
   - Failed test compilation: failure in the lifecycle, going directly to post phase. It will upload all artifacts generated.
 
-# Verify phase
+# Spotbugs phase
 
 In this phase, spotbug tests will be passed. As it is a heavy phase, it is only executed when a branch is going to merge.  
 
