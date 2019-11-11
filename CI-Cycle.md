@@ -58,23 +58,6 @@ In this phase, all tests will be executed.
   - Correct test compilation: it will continue with spring-boot:run and package phases.
   - Failed test compilation: failure in the lifecycle, going directly to post phase. It will upload all artifacts generated.
 
-# Spring-boot:run phase
-
-This phase is going to execute our project, creating and endpoint http://localhost:8080.
-
-As this phase is not considered interesting for the developement lifecycle, it only will be executed on master branch. 
-
-- Input: tested resources.
-
-# Package phase
-
-In this phase, all compiled resources are packaged in a distributable format, such as JAR. 
-
-- Input: tested resources.
-- Output: 
-  - Successful: packaged resources.
-  - Failed: go directly to failure post.
-
 # Verify phase
 
 In this phase, spotbug tests will be passed. 
@@ -84,10 +67,6 @@ In this phase, spotbug tests will be passed.
   - Bugs found: it will continue the lifecycle, storing all bugs in a file for archiving it later. 
   - No bugs found: continue with next phase.
 
-# Deploy phase
-
-
-
 # Benchmark phase
 
 In this phase, benchmark tests will be executed. As this could be a really slow phase, is being executed with a timeout. 
@@ -96,6 +75,14 @@ In this phase, benchmark tests will be executed. As this could be a really slow 
 - Output: 
   - Benchmarks have not caused a timeout: continue with the next phase.
   - Benchmarks have caused a timeout: store artifacts and provoking a failure.
+
+# Spring-boot:run phase
+
+This phase is going to execute our project, creating and endpoint http://localhost:8080.
+
+As this phase is not considered interesting for the developement lifecycle, it only will be executed on master branch. 
+
+- Input: tested resources.
 
 # Post phase
 
