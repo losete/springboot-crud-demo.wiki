@@ -26,7 +26,7 @@
   - Setup phase. Estimated: 2 hours
   - Validate phase. Estimated: 0.5 hours
   - Compile phase. Estimated: 0.1 hours
-  - Test phase. Estimated: 1 hour
+  - Test phase. Estimated: 2 hours
   - Verify phase. Estimated: 2 hours
   - Benchmark phase. Estimated: 1 hour
   - Spring-boot:run phase. Estimated: 0.25 hours
