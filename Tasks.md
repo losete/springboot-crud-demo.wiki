@@ -7,7 +7,7 @@
 - Fix warnings
 - Update plugins
 - Pom refactor
-- Dockerize
+- Dockerize app
 
 ## CI Cycle
 
