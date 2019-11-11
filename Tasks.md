@@ -7,6 +7,10 @@
 - Fix warnings
 - Update plugins
 - Pom refactor
+- Add maven plugins: 
+  - Checkstyle
+  - spotbugs
+  - sortpom
 - Dockerize app
 
 ## CI Cycle
