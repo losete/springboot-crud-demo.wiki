@@ -8,16 +8,26 @@
 - Update plugins. Estimated: 0.5 hours
 - Pom refactor. Estimated: 0.25 hours
 - Add maven plugins: 
-  - checkstyle. Estimated: 0.5 hours
-  - spotbugs. Estimated: 
-  - sortpom
-- Dockerize app
+  - checkstyle. Estimated: 0.75 hours
+  - spotbugs. Estimated: 1.25 hour
+  - sortpom. Estimated: 0.75 hours
+- Create simple tests. Estimated: 0.5 hours
+- Create benchmarks. Estimated: 1 hour
+- Dockerize app. Estimated: 2 hours
 
 ## CI Cycle
 
-- Design CI cycle
+- Design CI cycle. Estimated: 4 hours
   - Phases
   - Inputs / Outputs
   - Dependencies
   - Parallel tasks
 - Implement CI cycle
+  - Setup phase. Estimated: 2 hours
+  - Validate phase. Estimated: 0.5 hours
+  - Compile phase. Estimated: 0.1 hours
+  - Test phase. Estimated: 1 hour
+  - Verify phase. Estimated: 2 hours
+  - Benchmark phase. Estimated: 1 hour
+  - Spring-boot:run phase. Estimated: 0.25 hours
+  - Post phase: 6 hours
