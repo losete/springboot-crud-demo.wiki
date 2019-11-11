@@ -7,3 +7,10 @@ The main goal of this project is executing the [mvn spring-boot:run](https://doc
 
 In adittion, there will be a post phase for all related to uploading artifacts.
 
+# Validate phase
+
+- In: repository.
+- Out: 
+  - Validation tests passed: it will continue with compile phase.
+  - Not passed: failure in the lifecycle, going directly to post phase. It will only upload checkstyle report artifacts.
+
