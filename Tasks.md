@@ -17,6 +17,7 @@
 
 ## CI Cycle
 
+- Create pipeline skeletons and make them work properly. Estimated: 3 hours
 - Design CI cycle. Estimated: 4 hours
   - Phases
   - Inputs / Outputs
