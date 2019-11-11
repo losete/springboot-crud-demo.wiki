@@ -71,7 +71,7 @@ In this phase, spotbug tests will be passed. As it is a heavy phase, it is only 
 
 In this phase, benchmark tests will be executed. As this could be a really slow phase, is being executed with a timeout. 
 
-- Input: workspace already verified.
+- Input: workspace already tested.
 - Output: 
   - Benchmarks have not caused a timeout: continue with the next phase.
   - Benchmarks have caused a timeout: store artifacts and provoking a failure.
