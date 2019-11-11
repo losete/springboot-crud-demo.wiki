@@ -4,6 +4,7 @@ The main goal of this project is executing the [mvn spring-boot:run](https://doc
 - Compile
 - Test
 - spring-boot:run
+- Package
 - Verify
 - Install
 - Deploy
@@ -32,10 +33,19 @@ In this phase, all the resources will be compiled.
 
 # Test phase
 
-In this phase, all tests will be executed
+In this phase, all tests will be executed.
+
+- Input: compiled resources.
+- Output: 
+  - Correct test compilation: it will continue with spring-boot:run and pa phases.
+  - Failed test compilation: 
 
 
 # Spring-boot:run phase
+
+
+
+# Package phase
 
 
 
