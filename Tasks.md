@@ -2,7 +2,7 @@
 ## Maven project
 
 - Configure GitHub project. Estimated: 0.25 hours
-- Fix compilation problems. Estimated: 0.5 hoours
+- Fix compilation problems. Estimated: 0.5 hours
 - Solve dependency problems. Estimated: 0.5 hours
 - Fix warnings. Estimated: 0.75 hours
 - Update plugins. Estimated: 0.5 hours
