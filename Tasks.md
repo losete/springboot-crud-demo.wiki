@@ -1,4 +1,7 @@
 # Project tasks
+
+In this page there is a short estimation about all the tasks that this project will have
+
 ## Maven project
 
 - Configure GitHub project. Estimated: 0.25 hours
