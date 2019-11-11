@@ -13,7 +13,7 @@ The main goal of this project is executing the [mvn spring-boot:run](https://doc
 
 In adittion, there will be a post phase for all related to uploading artifacts.
 
-#Setup phase
+# Setup phase
 
 In this phase, different tasks have to be accomplished:
 
@@ -64,24 +64,34 @@ As this phase is not considered interesting for the developement lifecycle, it o
 
 # Package phase
 
+In this phase, all compiled resources are packaged in a distributable format, such as JAR. 
 
+- Input: tested resources.
+- Output: 
+  - Successful: packaged resources.
+  - Failed: 
 
 # Verify phase
 
+In this phase, spotbug tests will be passed. 
 
-
-# Install phase
-
-
+- Input: workspace after package phase.
+- Output: 
+  - Bugs finded: 
+  - No bugs finded: 
 
 # Benchmark phase
 
 In this phase, benchmark tests will be executed. As this could be a really slow phase, is being executed with a timeout. 
 
-- Input: project already compiled.
+- Input: project already packaged, including benchmark modules.
 - Output: 
   - Benchmarks have not caused a timeout: continue with the next phase.
-  - Benchmarks have caused a timeout: another pipeline will be executing for archiving all the artifacts.
+  - Benchmarks have caused a timeout: store artifacts and provoking a failure.
+
+# Install phase
+
+
 
 # Deploy phase
 
@@ -89,3 +99,7 @@ In this phase, benchmark tests will be executed. As this could be a really slow 
 
 # Post phase
 
+- Success: 
+  - Upload report artifacts.
+  - Automatic merge. 
+- Failure: this state will execute another pipeline for storing the artifacts, for not worrying about what has to be uploaded. 
