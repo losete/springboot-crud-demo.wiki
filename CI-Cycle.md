@@ -37,7 +37,7 @@ In this phase, all tests will be executed.
 
 - Input: compiled resources.
 - Output: 
-  - Correct test compilation: it will continue with spring-boot:run and pa phases.
+  - Correct test compilation: it will continue with spring-boot:run and package phases.
   - Failed test compilation: 
 
 
