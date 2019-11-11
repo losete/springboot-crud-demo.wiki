@@ -13,13 +13,21 @@ In adittion, there will be a post phase for all related to uploading artifacts.
 
 # Validate phase
 
-- In: repository.
-- Out: 
-  - Validation tests passed: it will continue with compile phase.
+In this phase, checkstyle tests will be executed.
+
+- Input: repository.
+- Output: 
+  - Validation tests passed: it will continue with compile phase. 
   - Not passed: failure in the lifecycle, going directly to post phase. It will only upload checkstyle report artifacts.
 
 # Compile phase
 
+In this phase, all the resources will be compiled.
+
+- Input: repository.
+- Output: 
+  - Correct compilation: it will continue with test phase.
+  - Failed compilation: it will provoke a failure status and go directly to post phase. 
 
 
 # Test phase
