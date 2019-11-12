@@ -7,6 +7,8 @@
 
  [Project configuration](Project-configuration)
 
+ [Tasks](Tasks)
+
 # CI/CD
 
  [CI/CD](CI-CD)
