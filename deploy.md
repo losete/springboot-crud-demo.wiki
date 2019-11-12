@@ -1,0 +1,23 @@
+# Running the project
+
+The project provides a `docker-compose` script that runs a mysql container. This container must be initialized with a
+password for root user in order to allow the application to interact with it. One way to initialize it is declare a
+environment variable that is used in docker-compose script
+
+```
+export MYSQL_DB_PASSWORD="rootpass"
+```
+This environment variable is used in `<project-root>/springboot-crud-demo/src/main/resources/application.properties`, so
+the deploy doesn't require more variables.
+
+The database must be initialiced before the application. Should run the docker-compose, sited on `<project-root>/dist/docker`
+```
+docker-compose up
+```
+
+
+```
+mvn spring-boot:run
+```
+
+You can modify the default mysql port, but if you do you must update these port on the `application.properties`.
