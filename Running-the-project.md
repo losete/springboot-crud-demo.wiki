@@ -1,6 +1,12 @@
 # Running the project
 
-This project is configurated with MySQL in a database. In order to execute it, you will have to follow these steps:
+As having the password in a configuration file is not sure, it has to be sent through an environment variable. In order to do so, the following command has to be executed:
+```
+export MYSQL_DB_PASSWORD="rootpass"
+```
+For changing it, you have to change it on docker-compose file.
+
+This project is configured with MySQL in a database. In order to execute it, you will have to follow these steps:
 ```
 docker-compose up
 mvn spring-boot:run
