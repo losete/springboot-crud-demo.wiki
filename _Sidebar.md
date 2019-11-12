@@ -1,8 +1,7 @@
 # Overview
-### General
 
  [Home](Home)	
 
- Runnign the project]
+ [Runnign the project]
 
-# CI/CD
+ [CI/CD](CI/CD)
