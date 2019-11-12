@@ -1,7 +1,7 @@
 # Overview
 
 # General
- [Home](Home)	
+## [Home](Home)	
 
  [Runnign the project](Running-the-project)
 
