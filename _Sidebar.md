@@ -2,15 +2,15 @@
 
 ## [Home](Home)	
 
- [Project configuration](Project-configuration)
-
  [Running the project](deploy)
 
  [Tasks](Tasks)
 
-## Project configuration
+## Plugins
 
- [Plugins](plugins)
+ [Plugins added](plugins)
+
+ [Plugins updated](Project-configuration)
 
 ## CI/CD
 
