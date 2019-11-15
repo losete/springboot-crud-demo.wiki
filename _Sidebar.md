@@ -8,9 +8,9 @@
 
 ## Plugins
 
- [Plugins added](plugins)
+ [Plugins added](Plugins-added)
 
- [Plugins updated](Project-configuration)
+ [Plugins updated](Plugins-updated)
 
 ## CI/CD
 
