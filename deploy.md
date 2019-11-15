@@ -21,3 +21,5 @@ mvn spring-boot:run
 ```
 
 You can modify the default mysql port, but if you do you must update this port on the `application.properties`.
+
+By default, this application is accesible at http://localhost:3306
