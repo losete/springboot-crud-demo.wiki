@@ -24,7 +24,7 @@ This plugin is associated with verify phase, using "check" goal, but you can exe
 mvn spotbugs:check
 ```
 
-## sortpom
+## Sortpom
 This plugin is used for checking if the pom code style follows the directives of the desired code style, defined on `src/main/config/pom_stylesheet.xml` file. 
 
 It is associated to validate phase, using "verify" goal. 
