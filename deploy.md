@@ -20,4 +20,4 @@ docker-compose up
 mvn spring-boot:run
 ```
 
-You can modify the default mysql port, but if you do you must update these port on the `application.properties`.
+You can modify the default mysql port, but if you do you must update this port on the `application.properties`.
