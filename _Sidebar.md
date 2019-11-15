@@ -2,7 +2,7 @@
 
 ## [Home](Home)	
 
- [Running the project](Running-the-project)
+ [Running the project](deploy)
 
  [Project configuration](Project-configuration)
 
