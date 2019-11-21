@@ -23,3 +23,12 @@ mvn spring-boot:run
 You can modify the default mysql port, but if you do you must update this port on the `application.properties`.
 
 By default, this application is accesible at http://localhost:3306
+
+Benchmarks also can be executed. For that, you have to execute the package phase
+```
+mvn package
+```
+and then execute the following command:
+```
+java -jar benchmarks/target/benchmarks.jar
+```
