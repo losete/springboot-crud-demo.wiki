@@ -57,14 +57,36 @@ In this phase, all tests will be executed.
 
 - Input: workspace with compiled resources.
 - Output: 
-  - Correct test compilation: it will continue with spring-boot:run and package phases.
+  - Correct test compilation: it will continue with Testing Pipeline phase.
   - Failed test compilation: failure in the lifecycle, going directly to post phase. It will upload all artifacts generated.
+
+### Execute Testing Pipeline
+
+In this phase, the testing pipeline is executed if we are in master.
+
+- Input: workspace with tested resources.
+- Output: 
+  - Correct: it will throe the Testing Pipeline.
+  - Failed: failure in the lifecycle, going directly to post phase. It will upload all artifacts generated.
+
+### Post phase
+
+In post phase, actions after the main lifecycle are executed. There are three differentiated phases:
+
+- Always: 
+  - Send reports via email.
+- Success: 
+  - Automatic merge. 
+- Failure: 
+  - Upload artifacts
 
 ## Testing pipeline
 
+This pipeline is only executed in master branch. It will be scheduled, for example, for being executed once per day.
+
 ### Spotbugs phase
 
-In this phase, spotbug tests will be passed. As it is a heavy phase, it is only executed when a branch is going to merge.  
+In this phase, spotbug tests will be passed.  
 
 - Input: workspace after test phase.
 - Output: 
@@ -75,7 +97,7 @@ In this phase, spotbug tests will be passed. As it is a heavy phase, it is only 
 
 In this phase, benchmark tests will be executed. As this could be a really slow phase, is being executed with a timeout. 
 
-- Input: workspace already tested.
+- Input: workspace after test phase.
 - Output: 
   - Benchmarks have not caused a timeout: continue with the next phase.
   - Benchmarks have caused a timeout: store artifacts and provoking a failure.
@@ -84,9 +106,7 @@ In this phase, benchmark tests will be executed. As this could be a really slow 
 
 This phase is going to execute our project, creating and endpoint http://localhost:8080.
 
-As this phase is not considered interesting for the developement lifecycle, it only will be executed on master branch. 
-
-- Input: tested resources.
+- Input: resources after Spotbugs phase.
 
 ### Post phase
 
@@ -94,7 +114,5 @@ In post phase, actions after the main lifecycle are executed. There are two diff
 
 - Always: 
   - Send reports via email.
-- Success: 
-  - Automatic merge. 
 - Failure: 
   - Upload artifacts
