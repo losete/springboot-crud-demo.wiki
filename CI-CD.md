@@ -21,7 +21,7 @@ In this phase, different tasks have to be accomplished:
 ```
 spring.datasource.url=jdbc:mysql://localhost:3306/springbootdb
 spring.datasource.username=root
-spring.datasource.password=passtests
+spring.datasource.password=${MYSQL_DB_PASSWORD}
 spring.jpa.hibernate.ddl-auto=update
 ```
 
