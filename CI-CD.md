@@ -12,7 +12,10 @@ The main goal of this project is executing the [mvn spring-boot:run](https://doc
 
 In adittion, there will be a post phase for all related to uploading artifacts.
 
-## Setup phase
+
+## Development pipeline 
+
+### Setup phase
 
 In this phase, different tasks have to be accomplished:
 
@@ -30,7 +33,7 @@ Accomplishing this tasks, inputs and outputs will be:
 - Input: non-configured repository.
 - Output: configured workspace. 
 
-## Validate phase
+### Validate phase
 
 In this phase, checkstyle tests (checkstyle and sortpom) will be executed.
 
@@ -39,7 +42,7 @@ In this phase, checkstyle tests (checkstyle and sortpom) will be executed.
   - Validation tests passed: it will continue with compile phase. 
   - Not passed: failure in the lifecycle, going directly to post phase. It will only upload checkstyle report artifacts.
 
-## Compile phase
+### Compile phase
 
 In this phase, all the resources will be compiled.
 
@@ -48,7 +51,7 @@ In this phase, all the resources will be compiled.
   - Correct compilation: it will continue with test phase.
   - Failed compilation: it will provoke a failure status and go directly to post phase. 
 
-## Test phase
+### Test phase
 
 In this phase, all tests will be executed.
 
@@ -57,7 +60,9 @@ In this phase, all tests will be executed.
   - Correct test compilation: it will continue with spring-boot:run and package phases.
   - Failed test compilation: failure in the lifecycle, going directly to post phase. It will upload all artifacts generated.
 
-## Spotbugs phase
+## Testing pipeline
+
+### Spotbugs phase
 
 In this phase, spotbug tests will be passed. As it is a heavy phase, it is only executed when a branch is going to merge.  
 
@@ -66,7 +71,7 @@ In this phase, spotbug tests will be passed. As it is a heavy phase, it is only 
   - Bugs found: it will continue the lifecycle, storing all bugs in a file for archiving it later. 
   - No bugs found: continue with next phase.
 
-## Benchmark phase
+### Benchmark phase
 
 In this phase, benchmark tests will be executed. As this could be a really slow phase, is being executed with a timeout. 
 
@@ -75,7 +80,7 @@ In this phase, benchmark tests will be executed. As this could be a really slow 
   - Benchmarks have not caused a timeout: continue with the next phase.
   - Benchmarks have caused a timeout: store artifacts and provoking a failure.
 
-## Spring-boot:run phase
+### Spring-boot:run phase
 
 This phase is going to execute our project, creating and endpoint http://localhost:8080.
 
@@ -83,11 +88,13 @@ As this phase is not considered interesting for the developement lifecycle, it o
 
 - Input: tested resources.
 
-## Post phase
+### Post phase
 
 In post phase, actions after the main lifecycle are executed. There are two differentiated phases:
 
-- Success: 
+- Always: 
   - Send reports via email.
+- Success: 
   - Automatic merge. 
-- Failure: this state will execute another pipeline for storing the artifacts, for not worrying about what has to be uploaded. 
+- Failure: 
+  - Upload artifacts
