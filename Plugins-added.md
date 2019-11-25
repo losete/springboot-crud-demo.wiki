@@ -33,3 +33,13 @@ For using it independently, the following command has to be executed:
 ```
 mvn sortpom:verify
 ```
+
+## JaCoCo plugin
+This plugin is used for checking the coverage percent of the tests. After executing it, it will generate some reports on target/site/jacoco, that can be seen in the index.html file.
+
+It is associated to test phase, using "report" goal. 
+
+For using it independently, the following command has to be executed: 
+```
+mvn jacoco:report
+```
