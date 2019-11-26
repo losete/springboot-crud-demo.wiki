@@ -23,7 +23,7 @@ In this page there is a list of the things treated on meetings
   - Document everything: what went OK, what went wrong... 
   - The solution has to be well documented
 
-## 26th November
+## Tuesday 26th November
 - Strong dependencies between jobs
 - Organize Jenkins
 - Commands and all that stuff with its format
