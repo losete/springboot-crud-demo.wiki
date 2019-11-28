@@ -9,7 +9,7 @@ export MYSQL_DB_PASSWORD="rootpass"
 ```
 It is also necessary to specify the IP where the database is launched. For that, assuming that we have it on localhost, we will run the following command:
 ```
-export MYSQL_DB_IP = localhost
+export MYSQL_DB_IP=localhost
 ```
 This environment variable is used in `<project-root>/springboot-crud-demo/src/main/resources/application.properties`, so
 the deploy doesn't require more variables.
